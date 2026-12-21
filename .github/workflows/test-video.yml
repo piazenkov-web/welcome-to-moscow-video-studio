@@ -1,0 +1,27 @@
+name: Test video render
+on:
+  push:
+    paths:
+      - '.github/workflows/test-video.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
+      - name: Generate synthetic Russian test
+        run: |
+          mkdir -p output
+          espeak-ng -v ru -s 175 -w output/voice.wav "Гость сказал, что приедет один. А приехал целый корпоратив! Добро пожаловать в Москву. Бронируйте с комфортом!"
+          printf '1\n00:00:00,000 --> 00:00:04,000\nГость сказал, что приедет один.\n\n2\n00:00:04,000 --> 00:00:09,000\nА приехал целый корпоратив!\n\n3\n00:00:09,000 --> 00:00:15,000\nБронируйте с комфортом!\n' > output/captions.srt
+          ffmpeg -y -f lavfi -i color=c=0x17334a:s=1080x1920:r=30:d=15 -i output/voice.wav -f lavfi -i sine=frequency=220:duration=15 -filter_complex "[1:a]apad[v];[2:a]volume=0.025[m];[v][m]amix=inputs=2:duration=longest[a]" -map 0:v -map "[a]" -vf "drawtext=font='DejaVu Sans':text='IA Welcome to Moscow':fontsize=65:fontcolor=white:x=(w-tw)/2:y=300,drawtext=font='DejaVu Sans':text='ТЕСТОВЫЙ РОЛИК':fontsize=55:fontcolor=white:x=(w-tw)/2:y=850,subtitles=output/captions.srt:force_style='FontName=DejaVu Sans,FontSize=18,MarginV=70'" -t 15 -c:v libx264 -pix_fmt yuv420p -c:a aac -movflags +faststart output/TEST_RU.mp4
+          ffprobe -v error -show_streams -show_format -of json output/TEST_RU.mp4 > output/qa.json
+          ffmpeg -v error -xerror -i output/TEST_RU.mp4 -f null -
+      - uses: actions/upload-artifact@v4
+        with:
+          name: test-video
+          path: output/
