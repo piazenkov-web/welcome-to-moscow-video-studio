@@ -1,0 +1,15 @@
+1
+00:00:00,180 --> 00:00:02,440
+Mr. Welcome: I booked one night in Moscow.
+
+2
+00:00:02,940 --> 00:00:06,385
+Mr. Welcome: Ten minutes later, I felt like a billionaire.
+
+3
+00:00:06,885 --> 00:00:09,270
+Miss Welcome AI: Your personal assistant has arrived.
+
+4
+00:00:09,770 --> 00:00:11,254
+Mr. Billionaire: I charge by the nap.
