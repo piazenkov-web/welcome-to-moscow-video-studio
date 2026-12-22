@@ -1,0 +1,6 @@
+{
+  "founder-clip": {"kind":"video","path":"clips/founder.mp4","origin":null,"license":null,"commercial_use":false,"rights_review":null},
+  "cat-clip": {"kind":"video","path":"clips/cat.mp4","origin":null,"license":null,"commercial_use":false,"rights_review":null},
+  "founder-line": {"kind":"audio","path":"voices/founder.wav","origin":null,"license":null,"commercial_use":false,"rights_review":null,"role":"Mr. Welcome","locale":"ru","transcript":null},
+  "cat-line": {"kind":"audio","path":"voices/cat.wav","origin":null,"license":null,"commercial_use":false,"rights_review":null,"role":"Mr. Billionaire","locale":"ru","transcript":null}
+}

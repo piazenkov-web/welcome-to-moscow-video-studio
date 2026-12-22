@@ -1,0 +1,117 @@
+[
+  {
+    "file": "IA_Welcome_Billionaire_EN_04.mp4",
+    "source": "gemini_generated_video (2).mp4",
+    "source_sha256": "c7dbe25e7c9abf788da0d4891381ca27761864f7676c5325ba278c6a5f8d3b6f",
+    "sha256": "857d6fd5fdb48760271803b5bafd03aed507b3d43cf9e64832db63b4b9359b80",
+    "duration": 15.0,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "codecs": "H264/AAC",
+    "full_decode": true,
+    "peak_db": -5.3,
+    "language": "en",
+    "tts": "Flite synthetic US English",
+    "native_review": "pending",
+    "commercial_rights_review": "pending",
+    "publication": false,
+    "paid_api_spend": 0,
+    "captions": "IA_Welcome_Billionaire_EN_04.srt",
+    "dialogue": [
+      {
+        "speaker": "Mr. Welcome",
+        "text": "Miss Welcome, turn my apartment into an office."
+      },
+      {
+        "speaker": "Miss Welcome AI",
+        "text": "Certainly. Where shall I put your desk?"
+      },
+      {
+        "speaker": "Mr. Welcome",
+        "text": "Right next to that beautiful view."
+      },
+      {
+        "speaker": "Miss Welcome AI",
+        "text": "Done. Productivity has fallen to zero."
+      }
+    ]
+  },
+  {
+    "file": "IA_Welcome_Billionaire_EN_05.mp4",
+    "source": "gemini_generated_video (8).mp4",
+    "source_sha256": "59950fcb6ddf03cfd78d99fa9fa035af0def329a0864dc920daf731b9e7f1ff0",
+    "sha256": "6de907c04c4647bd5ef0a896edee8ffdceb5454003cb8a7fb575ae539a283468",
+    "duration": 15.0,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "codecs": "H264/AAC",
+    "full_decode": true,
+    "peak_db": -4.9,
+    "language": "en",
+    "tts": "Flite synthetic US English",
+    "native_review": "pending",
+    "commercial_rights_review": "pending",
+    "publication": false,
+    "paid_api_spend": 0,
+    "captions": "IA_Welcome_Billionaire_EN_05.srt",
+    "dialogue": [
+      {
+        "speaker": "Mr. Welcome",
+        "text": "Would you like a quick tour of the penthouse?"
+      },
+      {
+        "speaker": "Guest",
+        "text": "Of course. How long will it take?"
+      },
+      {
+        "speaker": "Mr. Welcome",
+        "text": "About ten minutes."
+      },
+      {
+        "speaker": "Guest",
+        "text": "Excellent. I have canceled my gym membership."
+      }
+    ]
+  },
+  {
+    "file": "IA_Welcome_Billionaire_EN_06.mp4",
+    "source": "gemini_generated_video (9).mp4",
+    "source_sha256": "72ce8a532dd7b9f4d0c56db5f26b6d2564bc1e58e968b95c071590e2bc5aec16",
+    "sha256": "4aef38be18e40d0c8b2f5bd237f290fc3bcd4f619d90b4c595a2b273e8b301c9",
+    "duration": 15.033333,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "codecs": "H264/AAC",
+    "full_decode": true,
+    "peak_db": -4.9,
+    "language": "en",
+    "tts": "Flite synthetic US English",
+    "native_review": "pending",
+    "commercial_rights_review": "pending",
+    "publication": false,
+    "paid_api_spend": 0,
+    "captions": "IA_Welcome_Billionaire_EN_06.srt",
+    "dialogue": [
+      {
+        "speaker": "Mr. Welcome",
+        "text": "Who put a tax on my morning coffee?"
+      },
+      {
+        "speaker": "Mr. Happy",
+        "text": "Not me. I only collect biscuits."
+      },
+      {
+        "speaker": "Mr. Billionaire",
+        "text": "It is my new luxury tax."
+      },
+      {
+        "speaker": "Mr. Welcome",
+        "text": "But this is my coffee!"
+      },
+      {
+        "speaker": "Mr. Billionaire",
+        "text": "Exactly. No discounts for staff."
+      }
+    ]
+  }
+]

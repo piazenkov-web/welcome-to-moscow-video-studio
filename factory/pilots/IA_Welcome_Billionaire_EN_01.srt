@@ -1,0 +1,15 @@
+1
+00:00:00,180 --> 00:00:02,675
+Mr. Welcome: I came to Moscow for two hours.
+
+2
+00:00:03,175 --> 00:00:06,700
+Mr. Welcome: My cat has already taken over the penthouse.
+
+3
+00:00:07,200 --> 00:00:09,180
+Mr. Welcome: So, who is the boss now?
+
+4
+00:00:09,680 --> 00:00:11,728
+Mr. Billionaire: You. On a two week trial.

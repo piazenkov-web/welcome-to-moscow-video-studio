@@ -1,0 +1,22 @@
+{
+  "demo": false,
+  "paid_api_budget": 0,
+  "publication": false,
+  "script_provider": "offline",
+  "registration_confirmed": false,
+  "episodes": [
+    {
+      "id": "replace-with-unique-id",
+      "story_id": "replace-with-unique-story-id",
+      "title": "REVIEW REQUIRED",
+      "locale": "ru",
+      "native_review": null,
+      "editorial_review": null,
+      "editorial_score": null,
+      "scenes": [
+        {"clip": "founder-clip", "voice": "founder-line", "start": 0, "seconds": 8, "role": "Mr. Welcome", "text": "REPLACE WITH APPROVED SCRIPT"},
+        {"clip": "cat-clip", "voice": "cat-line", "start": 0, "seconds": 7, "role": "Mr. Billionaire", "text": "REPLACE WITH APPROVED PUNCHLINE"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+1
+00:00:00,100 --> 00:00:03,000
+Mr. Welcome: Mr. Happy, why should I hire you?
+
+2
+00:00:03,667 --> 00:00:06,427
+Mr. Happy: I never miss a meeting. Especially lunch.
+
+3
+00:00:07,100 --> 00:00:09,630
+Mr. Billionaire: Interesting. What salary do you want?
+
+4
+00:00:10,300 --> 00:00:11,625
+Mr. Happy: Two biscuits a day.
+
+5
+00:00:12,300 --> 00:00:14,929
+Mr. Billionaire: You're hired. I'll take the biscuits.
