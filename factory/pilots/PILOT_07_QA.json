@@ -1,0 +1,21 @@
+{
+  "technical": "passed",
+  "full_decode": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "video": "h264",
+  "audio": "aac",
+  "duration_seconds": 16.233333,
+  "max_volume_db": -5.0,
+  "sha256": "c05c773d154c5e7a290fb9db6228ba0182c3b5e641011dcc77808658978d9630",
+  "human_review": "pending",
+  "source": "gemini_generated_video.mp4",
+  "source_sha256": "c365e472cac609bd31a0d6be6fe8c66c702d464c5b60dab626cb52100918e8c7",
+  "language": "en",
+  "tts": "Flite synthetic US English",
+  "publication": false,
+  "paid_api_spend": 0,
+  "native_review": "pending",
+  "commercial_rights_review": "pending"
+}
