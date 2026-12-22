@@ -1,0 +1,113 @@
+[
+  {
+    "file": "IA_Welcome_Billionaire_EN_01.mp4",
+    "source": "gemini_generated_video (4).mp4",
+    "source_sha256": "00af0257bd269c8f76b5bd219840b89059f8947fb867c99e7674c76650ac993f",
+    "sha256": "532f9cec1990100e0c779d33de0da50524dccbdb71cb9b3a054f5954df4eef20",
+    "duration": 15.0,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "codecs": "H264/AAC",
+    "full_decode": true,
+    "peak_db": -5.1,
+    "language": "en",
+    "tts": "Flite synthetic US English",
+    "native_review": "pending",
+    "commercial_rights_review": "pending",
+    "publication": false,
+    "paid_api_spend": 0,
+    "captions": "IA_Welcome_Billionaire_EN_01.srt",
+    "dialogue": [
+      {
+        "speaker": "Mr. Welcome",
+        "text": "I came to Moscow for two hours."
+      },
+      {
+        "speaker": "Mr. Welcome",
+        "text": "My cat has already taken over the penthouse."
+      },
+      {
+        "speaker": "Mr. Welcome",
+        "text": "So, who is the boss now?"
+      },
+      {
+        "speaker": "Mr. Billionaire",
+        "text": "You. On a two week trial."
+      }
+    ]
+  },
+  {
+    "file": "IA_Welcome_Billionaire_EN_02.mp4",
+    "source": "gemini_generated_video.mp4",
+    "source_sha256": "c365e472cac609bd31a0d6be6fe8c66c702d464c5b60dab626cb52100918e8c7",
+    "sha256": "d2bdf2eee0a069cf32a33f1a861ee516e31e9902e53f3dfea9230774a0b89ab5",
+    "duration": 15.0,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "codecs": "H264/AAC",
+    "full_decode": true,
+    "peak_db": -5.1,
+    "language": "en",
+    "tts": "Flite synthetic US English",
+    "native_review": "pending",
+    "commercial_rights_review": "pending",
+    "publication": false,
+    "paid_api_spend": 0,
+    "captions": "IA_Welcome_Billionaire_EN_02.srt",
+    "dialogue": [
+      {
+        "speaker": "Mr. Welcome",
+        "text": "We are staying for just one night."
+      },
+      {
+        "speaker": "Mr. Happy",
+        "text": "I canceled our flight home."
+      },
+      {
+        "speaker": "Mr. Welcome",
+        "text": "Who gave you permission?"
+      },
+      {
+        "speaker": "Mr. Happy",
+        "text": "The sofa. It looked lonely."
+      }
+    ]
+  },
+  {
+    "file": "IA_Welcome_Billionaire_EN_03.mp4",
+    "source": "gemini_generated_video (3).mp4",
+    "source_sha256": "5fea64439c383c0cf41ab7e4780ef0dd762d4773b7264afd6c21b4c008b8129f",
+    "sha256": "b4645de76fe856eb4689896fd98dc57f285757d0a425bebcf35962db77dd972d",
+    "duration": 15.0,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "codecs": "H264/AAC",
+    "full_decode": true,
+    "peak_db": -5.0,
+    "language": "en",
+    "tts": "Flite synthetic US English",
+    "native_review": "pending",
+    "commercial_rights_review": "pending",
+    "publication": false,
+    "paid_api_spend": 0,
+    "captions": "IA_Welcome_Billionaire_EN_03.srt",
+    "dialogue": [
+      {
+        "speaker": "Mr. Welcome",
+        "text": "I booked one night in Moscow."
+      },
+      {
+        "speaker": "Mr. Welcome",
+        "text": "Ten minutes later, I felt like a billionaire."
+      },
+      {
+        "speaker": "Miss Welcome AI",
+        "text": "Your personal assistant has arrived."
+      },
+      {
+        "speaker": "Mr. Billionaire",
+        "text": "I charge by the nap."
+      }
+    ]
+  }
+]
