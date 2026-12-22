@@ -1,0 +1,15 @@
+1
+00:00:00,180 --> 00:00:02,570
+Mr. Welcome: We are staying for just one night.
+
+2
+00:00:03,070 --> 00:00:04,890
+Mr. Happy: I canceled our flight home.
+
+3
+00:00:05,390 --> 00:00:07,055
+Mr. Welcome: Who gave you permission?
+
+4
+00:00:07,555 --> 00:00:09,535
+Mr. Happy: The sofa. It looked lonely.
