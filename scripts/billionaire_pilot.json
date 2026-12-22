@@ -1,0 +1,205 @@
+{
+  "series": "Mr. Billionaire vs. The World",
+  "brand": "IA Welcome to Moscow",
+  "status": "draft_requires_native_review",
+  "registration_url": null,
+  "publication": false,
+  "paid_api_budget": 0,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": [
+      15,
+      25
+    ]
+  },
+  "episodes": [
+    {
+      "id": "billionaire-1",
+      "locale": "ru",
+      "title": "Марс",
+      "dialogue": [
+        "Владимир: Маск собирается на Марс!",
+        "Кот: Я уже открыл там апартаменты.",
+        "Владимир: Там нет кислорода!",
+        "Кот: Кислород — дополнительная услуга."
+      ],
+      "cta": "Вступай в IA Welcome Club",
+      "utm_content": "billionaire-1",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    },
+    {
+      "id": "billionaire-2",
+      "locale": "ru",
+      "title": "Инвестиции",
+      "dialogue": [
+        "Владимир: Баффетт инвестирует на десятилетия.",
+        "Кот: Я тоже инвестировал в тебя.",
+        "Владимир: И какая доходность?",
+        "Кот: Десять лет бесплатных завтраков."
+      ],
+      "cta": "Вступай в IA Welcome Club",
+      "utm_content": "billionaire-2",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    },
+    {
+      "id": "billionaire-3",
+      "locale": "ru",
+      "title": "Доставка",
+      "dialogue": [
+        "Владимир: Безос доставляет всё.",
+        "Кот: Я доставляю счастье.",
+        "Собака: А зарплату?",
+        "Кот: Не всё сразу."
+      ],
+      "cta": "Вступай в IA Welcome Club",
+      "utm_content": "billionaire-3",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    },
+    {
+      "id": "billionaire-4",
+      "locale": "en",
+      "title": "Mars rental",
+      "dialogue": [
+        "Welcome: Musk wants to go to Mars.",
+        "Cat: I already designed the penthouse.",
+        "Welcome: There's no oxygen!",
+        "Cat: Premium amenity."
+      ],
+      "cta": "Join IA Welcome Club",
+      "utm_content": "billionaire-4",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    },
+    {
+      "id": "billionaire-5",
+      "locale": "en",
+      "title": "Board meeting",
+      "dialogue": [
+        "Welcome: Zuckerberg built a social network.",
+        "Cat: I built a network too.",
+        "Welcome: How many members?",
+        "Cat: Nine lives. All premium accounts."
+      ],
+      "cta": "Join IA Welcome Club",
+      "utm_content": "billionaire-5",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    },
+    {
+      "id": "billionaire-6",
+      "locale": "en",
+      "title": "Room service",
+      "dialogue": [
+        "Welcome: Bezos delivers almost everything.",
+        "Dog: I deliver room service.",
+        "Cat: And I deliver invoices.",
+        "Dog: Somehow only you get tips."
+      ],
+      "cta": "Join IA Welcome Club",
+      "utm_content": "billionaire-6",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    },
+    {
+      "id": "billionaire-7",
+      "locale": "ar",
+      "title": "الاستقبال الملكي",
+      "dialogue": [
+        "فلاديمير: تخيل أن ضيفاً ملكياً سيزورنا.",
+        "القط: سأقدم له جناحي الخاص.",
+        "فلاديمير: يا لكرمك!",
+        "القط: لكن العرش ليس ضمن الحجز."
+      ],
+      "cta": "انضم إلى IA Welcome Club",
+      "utm_content": "billionaire-7",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    },
+    {
+      "id": "billionaire-8",
+      "locale": "ar",
+      "title": "السيارة الفاخرة",
+      "dialogue": [
+        "فلاديمير: هل جهزت السيارة للضيف؟",
+        "الكلب: نعم، سيارة فاخرة.",
+        "فلاديمير: وأين هي؟",
+        "القط: حجزتها لنفسي. للضيف سيارة أخرى."
+      ],
+      "cta": "انضم إلى IA Welcome Club",
+      "utm_content": "billionaire-8",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    },
+    {
+      "id": "billionaire-9",
+      "locale": "ar",
+      "title": "القهوة",
+      "dialogue": [
+        "فلاديمير: قدم القهوة للضيف المهم.",
+        "الكلب: حاضر.",
+        "فلاديمير: لماذا تجلس مكان الضيف؟",
+        "القط: لأنني أهم ضيف في هذا الاجتماع."
+      ],
+      "cta": "انضم إلى IA Welcome Club",
+      "utm_content": "billionaire-9",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    },
+    {
+      "id": "billionaire-10",
+      "locale": "zh",
+      "title": "太空公寓",
+      "dialogue": [
+        "弗拉基米尔：马斯克想去火星。",
+        "猫：我已经设计好了火星公寓。",
+        "弗拉基米尔：那里没有氧气！",
+        "猫：氧气属于升级服务。"
+      ],
+      "cta": "加入 IA Welcome Club",
+      "utm_content": "billionaire-10",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    },
+    {
+      "id": "billionaire-11",
+      "locale": "zh",
+      "title": "智能酒店",
+      "dialogue": [
+        "弗拉基米尔：我们要学习马云的创业精神。",
+        "猫：我已经实现了自动化。",
+        "弗拉基米尔：自动化了什么？",
+        "猫：你负责工作，我负责收钱。"
+      ],
+      "cta": "加入 IA Welcome Club",
+      "utm_content": "billionaire-11",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    },
+    {
+      "id": "billionaire-12",
+      "locale": "zh",
+      "title": "机器人管家",
+      "dialogue": [
+        "弗拉基米尔：机器人能提供什么服务？",
+        "狗：送行李，送早餐。",
+        "弗拉基米尔：那猫负责什么？",
+        "猫：负责给机器人开会。"
+      ],
+      "cta": "加入 IA Welcome Club",
+      "utm_content": "billionaire-12",
+      "scene_status": "not_generated",
+      "fictional_parody": true
+    }
+  ],
+  "rules": [
+    "No celebrity likeness or voice endorsement without rights",
+    "Native review before rendering",
+    "Confirm registration URL and club availability before CTA",
+    "No paid API or publication without approval"
+  ]
+}
